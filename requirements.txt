@@ -1,0 +1,12 @@
+kagglehub
+duckdb
+pyarrow
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+geopandas
+requests
+openpyxl
+jupyterlab
